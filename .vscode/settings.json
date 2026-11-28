@@ -1,5 +1,13 @@
 {
   "java.compile.nullAnalysis.mode": "automatic",
-  "java.configuration.updateBuildConfiguration": "interactive",  "debug.openDebug": "neverOpen",
-  "terminal.integrated.inheritEnv": false
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "task.allowAutomaticTasks": true,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
